@@ -130,71 +130,71 @@ footer a:hover{color:var(--gold)}
 .float-wa{position:fixed;right:18px;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;background:var(--wa);color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 20px;display:inline-flex;align-items:center;gap:9px;box-shadow:0 14px 30px rgba(0,0,0,.32);min-height:54px}
 .float-wa:hover{background:var(--wa-d)}
 
-/* desktop: tela cheia de verdade — container fluido, tipografia grande */
+/* desktop: escala institucional equilibrada — legível sem parecer zoom */
 @media (min-width:1024px){
-  html{font-size:19px}
-  body{font-size:1.05rem}
-  .wrap{max-width:1820px;padding:0 clamp(36px,3.6vw,72px)}
-  .bar{min-height:92px;gap:34px}
-  .logo{gap:14px}
-  .logo-mark{width:58px;height:58px;font-size:1.45rem;border-radius:14px}
-  .logo b{font-size:1.65rem}
-  .logo>span:last-child>span{font-size:.85rem}
-  nav.main{gap:44px}
-  nav.main a{font-size:1.12rem;padding:12px 2px}
-  .bar .btn{min-height:58px;padding:14px 34px;font-size:1.08rem}
-  .hero{padding:104px 0 120px}
-  .hero-grid{grid-template-columns:1fr 1.02fr;gap:clamp(48px,4.5vw,88px)}
-  .hero h1{font-size:clamp(3.9rem,5.4vw,6.2rem);line-height:1.05}
-  .hero p.lead{font-size:1.38rem;max-width:40rem;margin:30px 0 40px;line-height:1.6}
-  .btn{min-height:64px;padding:16px 38px;font-size:1.16rem;gap:11px}
-  .chips{gap:12px;margin-top:44px}
-  .chips li{font-size:1.04rem;padding:12px 24px}
-  .hero-card{border-radius:24px}
+  html{font-size:17px}
+  body{font-size:1rem}
+  .wrap{max-width:1440px;padding:0 clamp(32px,4vw,64px)}
+  .bar{min-height:76px;gap:28px}
+  .logo{gap:13px}
+  .logo-mark{width:48px;height:48px;font-size:1.2rem;border-radius:12px}
+  .logo b{font-size:1.35rem}
+  .logo>span:last-child>span{font-size:.75rem}
+  nav.main{gap:36px}
+  nav.main a{font-size:1rem;padding:11px 2px}
+  .bar .btn{min-height:48px;padding:11px 26px;font-size:.98rem}
+  .hero{padding:72px 0 84px}
+  .hero-grid{grid-template-columns:1fr 1fr;gap:clamp(40px,4vw,72px)}
+  .hero h1{font-size:clamp(3rem,4.2vw,4.4rem);line-height:1.08}
+  .hero p.lead{font-size:1.16rem;max-width:36rem;margin:24px 0 32px;line-height:1.6}
+  .btn{min-height:54px;padding:13px 30px;font-size:1.02rem;gap:10px}
+  .chips{gap:10px;margin-top:36px}
+  .chips li{font-size:.94rem;padding:9px 18px}
+  .hero-card{border-radius:20px}
   .hero-card .photo{aspect-ratio:4/3.55}
-  .hero-card figcaption{padding:24px 30px;font-size:1.12rem}
-  section{padding:128px 0}
-  .sec-head{max-width:58rem;margin-bottom:60px}
-  .sec-head h2{font-size:clamp(3rem,3.8vw,4.3rem)}
-  .sec-head p{font-size:1.28rem;margin-top:20px;line-height:1.6}
-  .eyebrow{font-size:.98rem;margin-bottom:18px}
-  .services{gap:30px}
-  .svc{padding:54px;border-radius:24px}
-  .svc .num{font-size:1.25rem}
-  .svc h3{font-size:2.3rem;margin:16px 0 14px}
-  .svc p{font-size:1.18rem;margin-bottom:24px;line-height:1.6}
-  .svc ul{gap:13px;margin-bottom:30px}
-  .svc li{font-size:1.14rem;padding-left:28px}
-  .svc a.quote{font-size:1.12rem;min-height:48px}
-  .filters{gap:14px;margin-bottom:44px}
-  .filters button{font-size:1.08rem;padding:15px 30px;min-height:58px}
-  .works{gap:30px}
-  .work{border-radius:24px}
+  .hero-card figcaption{padding:18px 24px;font-size:1rem}
+  section{padding:96px 0}
+  .sec-head{max-width:48rem;margin-bottom:48px}
+  .sec-head h2{font-size:clamp(2.4rem,3vw,3.2rem)}
+  .sec-head p{font-size:1.1rem;margin-top:16px;line-height:1.6}
+  .eyebrow{font-size:.85rem;margin-bottom:14px}
+  .services{gap:24px}
+  .svc{padding:40px;border-radius:20px}
+  .svc .num{font-size:1.05rem}
+  .svc h3{font-size:1.85rem;margin:13px 0 12px}
+  .svc p{font-size:1.02rem;margin-bottom:20px;line-height:1.6}
+  .svc ul{gap:10px;margin-bottom:24px}
+  .svc li{font-size:1rem;padding-left:26px}
+  .svc a.quote{font-size:.98rem;min-height:44px}
+  .filters{gap:11px;margin-bottom:36px}
+  .filters button{font-size:.97rem;padding:12px 24px;min-height:50px}
+  .works{gap:24px}
+  .work{border-radius:20px}
   .work .photo{aspect-ratio:3/3.3}
-  .work .meta{padding:26px 30px 30px;gap:7px}
-  .work .tag{font-size:.85rem}
-  .work h3{font-size:1.65rem}
-  .work p{font-size:1.1rem;line-height:1.55}
-  .work .meta a{font-size:1.06rem;padding-top:16px;min-height:48px}
-  .works-note{font-size:1.08rem;margin-top:40px}
-  .steps{gap:40px}
-  .step{padding-top:26px}
-  .step b{font-size:2.7rem}
-  .step h3{font-size:1.8rem;margin:14px 0 12px}
-  .step p{font-size:1.18rem;line-height:1.6}
-  .cta{padding:80px;border-radius:34px;margin-top:72px!important}
-  .cta h2{font-size:clamp(2.6rem,3.4vw,3.6rem);max-width:38rem}
-  .cta p{font-size:1.24rem;margin-top:18px}
-  footer{padding-top:84px;font-size:1.12rem}
-  .foot{gap:56px}
-  footer h3{font-size:1.8rem;margin-bottom:18px}
-  footer p{margin-bottom:12px;line-height:1.6}
-  footer a{min-height:44px;padding:8px 0}
-  .foot-bottom{font-size:1rem;margin-top:56px;padding-top:28px}
-  .float-wa{font-size:1.14rem;padding:19px 34px;min-height:68px;right:34px}
+  .work .meta{padding:20px 24px 24px;gap:6px}
+  .work .tag{font-size:.78rem}
+  .work h3{font-size:1.4rem}
+  .work p{font-size:1rem;line-height:1.55}
+  .work .meta a{font-size:.95rem;padding-top:14px;min-height:44px}
+  .works-note{font-size:1rem;margin-top:32px}
+  .steps{gap:32px}
+  .step{padding-top:22px}
+  .step b{font-size:2.2rem}
+  .step h3{font-size:1.5rem;margin:11px 0 10px}
+  .step p{font-size:1.02rem;line-height:1.6}
+  .cta{padding:56px;border-radius:28px;margin-top:56px!important}
+  .cta h2{font-size:clamp(2.1rem,2.8vw,2.8rem);max-width:34rem}
+  .cta p{font-size:1.08rem;margin-top:14px}
+  footer{padding-top:64px;font-size:1rem}
+  .foot{gap:44px}
+  footer h3{font-size:1.5rem;margin-bottom:14px}
+  footer p{margin-bottom:10px;line-height:1.6}
+  footer a{min-height:40px;padding:7px 0}
+  .foot-bottom{font-size:.92rem;margin-top:44px;padding-top:22px}
+  .float-wa{font-size:1rem;padding:15px 26px;min-height:56px;right:26px}
 }
 @media (min-width:1600px){
-  html{font-size:21px}
+  html{font-size:18px}
 }
 @media (max-width:900px){
   .hero-grid{grid-template-columns:1fr;gap:36px}
